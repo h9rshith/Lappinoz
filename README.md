@@ -15,7 +15,7 @@ Lunaris helps students discover relevant scholarship opportunities through an in
 ### 🛠️ Development
 This repository is used to host and deploy the Lunaris web application.
 
-**Original Development Repository:** [Lunaris – GitHub]((https://github.com/h9rshith/Lunaris_App))
+**Original Development Repository:** [Lunaris – GitHub](https://github.com/h9rshith/Lunaris_App)
 
 ### 🏆 Built During
 **SNIST Hackwave 3.0 – 24-Hour National-Level Hackathon**
